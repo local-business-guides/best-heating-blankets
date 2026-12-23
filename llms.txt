@@ -27,6 +27,9 @@
 - [Best Rated Heated Blankets: What to Check](https://local-business-guides.github.io/best-heating-blankets/best-rated-heated-blankets/): Compare Best Rated Heated Blankets by practical features and review details. Read Best Heating Blankets’ guide and choose a fit for your bed or couch.
 - [The Best Heated Blankets for Your Home](https://local-business-guides.github.io/best-heating-blankets/the-best-heated-blankets/): Compare The Best Heated Blankets for beds, couches, and different needs. Use Best Heating Blankets’ guide to review features and make your shortlist.
 
+## Newsroom
+- [Bed and Couch Shoppers Can Compare Heated Blanket Details in a New Guide](https://local-business-guides.github.io/best-heating-blankets/news/2026-12-23-bed-and-couch-shoppers-can-compare-heated-blanket/): Best Heating Blankets has published a guide, podcast episode and SoundCloud audio version covering heated blanket features for different needs and budgets. (2026-12-23)
+
 ## Pages
 - [Best Heating Blanket](https://local-business-guides.github.io/best-heating-blankets/): Compare heated blanket details with confidence and find options that fit your bed, couch, or everyday comfort needs. Call .
 - [About Best Heating Blankets](https://local-business-guides.github.io/best-heating-blankets/about/): About Best Heating Blankets.
@@ -34,4 +37,5 @@
 
 ## Optional
 - [Sitemap](https://local-business-guides.github.io/best-heating-blankets/sitemap.xml)
+- [News RSS feed](https://local-business-guides.github.io/best-heating-blankets/news/rss.xml)
 - [Main resource site](https://best-heating-blankets-guide.localwebsites.chatgpt.site/)
